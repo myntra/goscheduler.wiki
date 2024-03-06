@@ -78,7 +78,7 @@ The introduction of recurring schedules required distinguishing between one-time
 
 - **recurring_schedule_runs**: This table maintains the various system-generated schedules and their corresponding mapping to the parent recurring schedule. The data is indexed on parent_schedule_id so that given a schedule id, the system can fetch all the runs corresponding to the recurring schedule.
 
-The schema for these Cassandra tables can be found in the Go-Scheduler source code, linked [here](https://chat.openai.com/?model=gpt-4#).
+The schema for these Cassandra tables can be found [here](https://github.com/myntra/goscheduler/wiki/Database-Schema).
 
 ### Working of recurring-schedules
 #### Creation of Recurring Schedules
