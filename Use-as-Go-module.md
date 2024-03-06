@@ -150,7 +150,7 @@ func main() {
 ```
 
 # Customizable Callback
-Using `FooBarCallback` defined [here](https://github.com/huddedar34/test/wiki/Use-as-Separate-Service#customizable-callback)
+Using `FooBarCallback` defined [here](https://github.com/myntra/goscheduler/wiki/Use-as-Separate-Service#customizable-callback)
 
 ```go
 package main
