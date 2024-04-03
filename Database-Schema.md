@@ -114,7 +114,7 @@ This keyspace contains all the meta-data information i.e. apps onboarded, poller
 - `id`: The application ID.
 - `partitions`: The number of partitions.
 - `active`: Whether the application is active or not.
-- `configuration`: application-level configurations.
+- `configuration`: Application level configurations.
 
 **Primary Key**: `(id)`
 
